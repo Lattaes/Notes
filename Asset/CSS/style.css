@@ -1,0 +1,40 @@
+.wrapper{
+    width: 870px;
+    margin: 0 auto;
+}
+h1{
+    margin-left: -8px;
+    margin-top: 30px;
+    font-family: 'Libre Baskerville', serif;
+
+}
+h2{
+    margin-left: -1px;
+}
+h2{
+    margin-left: -6px;
+}
+p{
+    margin-right: 25px;
+}
+.card-me{
+    background-color: #151E4E;
+    margin:auto;
+    height: 4rem; 
+    width: 61rem; 
+    border-radius: 15px;
+    margin-top: 15px;
+}
+.card-me-2{
+    margin:auto; 
+    width: 50rem; 
+    border-radius: 15px;
+    margin-top: 15px;
+    height: 16.5rem;
+}
+.search-me{
+    border-radius: 8px;
+    margin-right: 8px;
+    padding: 4px;
+    width: 18rem;
+}
